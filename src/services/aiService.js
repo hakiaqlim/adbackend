@@ -1,12 +1,18 @@
 
 const OpenAI = require('openai');
 
-const openai = new OpenAI({
-    apiKey: process.env.OPENAI_API_KEY,
-});
+const getOpenAIClient = () => {
+    if (!process.env.OPENAI_API_KEY || process.env.OPENAI_API_KEY === 'your_openai_api_key') {
+        return null;
+    }
+    return new OpenAI({
+        apiKey: process.env.OPENAI_API_KEY,
+    });
+};
 
 const generateAdContent = async (title, category, price) => {
-    if (!process.env.OPENAI_API_KEY || process.env.OPENAI_API_KEY === 'your_openai_api_key') {
+    const openai = getOpenAIClient();
+    if (!openai) {
         // Mock response if API key is not set
         return {
             description: `Premium ${title} available in ${category} for just $${price}! Don't miss out on this amazing deal.`,
