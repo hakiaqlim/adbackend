@@ -1,0 +1,79 @@
+2025-12-29T18:02:13.032Z - GET /api/ads hit
+2025-12-29T18:02:13.260Z - Found 0 ads
+2025-12-29T18:02:13.296Z - GET /api/ads hit
+2025-12-29T18:02:13.563Z - Found 0 ads
+2025-12-29T18:03:18.649Z - Authenticate middleware hit
+2025-12-29T18:03:18.653Z - Token verification failed: jwt malformed
+2025-12-29T18:07:35.645Z - Authenticate middleware hit
+2025-12-29T18:07:35.648Z - Token verification failed: jwt malformed
+2025-12-29T18:17:51.990Z - [AUTH] Login attempt for email: aqlimhakima@gmail.com
+2025-12-29T18:17:52.371Z - [AUTH] Login failed: User not verified (aqlimhakima@gmail.com)
+2025-12-29T18:18:09.453Z - [AUTH] Login attempt for email: aqlimhakima@gmail.com
+2025-12-29T18:18:09.779Z - [AUTH] Login failed: User not verified (aqlimhakima@gmail.com)
+2025-12-29T18:24:09.514Z - [AUTH] Login attempt for email: aqlimhakima@gmail.com
+2025-12-29T18:24:09.890Z - [AUTH] Login failed: User not verified (aqlimhakima@gmail.com)
+2025-12-29T18:24:36.562Z - [AUTH] Login attempt for email: aqlimhakima@gmail.com
+2025-12-29T18:24:36.895Z - [AUTH] Login failed: User not verified (aqlimhakima@gmail.com)
+2025-12-29T18:28:43.636Z - [AUTH] Login attempt for email: aqlimhakima@gmail.com
+2025-12-29T18:28:44.016Z - [AUTH] Login failed: User not verified (aqlimhakima@gmail.com)
+2025-12-29T18:28:58.732Z - [AUTH] New user registered: aqlimhakim@gmail.com. Verification token: aa6feuz64r
+2025-12-29T18:29:27.844Z - [AUTH] Login attempt for email: aqlimhakima@gmail.com
+2025-12-29T18:29:28.176Z - [AUTH] Login failed: User not verified (aqlimhakima@gmail.com)
+2025-12-29T18:29:32.903Z - [AUTH] Login attempt for email: aqlimhakima@gmail.com
+2025-12-29T18:29:33.194Z - [AUTH] Login failed: User not verified (aqlimhakima@gmail.com)
+2025-12-29T18:30:56.630Z - [AUTH] New user registered: aqlimhakima@gmail.com. Verification token: 3wokwji95tm
+2025-12-29T18:31:51.691Z - [AUTH] Login attempt for email: aqlimhakima@gmail.com
+2025-12-29T18:31:52.011Z - [AUTH] Login successful for aqlimhakima@gmail.com
+2025-12-29T18:31:52.527Z - GET /api/ads hit
+2025-12-29T18:31:52.727Z - Found 0 ads
+2025-12-29T18:31:53.229Z - GET /api/ads hit
+2025-12-29T18:31:53.482Z - Found 0 ads
+2025-12-29T18:32:39.402Z - Authenticate middleware hit
+2025-12-29T18:33:11.679Z - Authenticate middleware hit
+2025-12-29T18:35:36.936Z - Authenticate middleware hit
+2025-12-29T18:35:42.011Z - POST /api/ads hit - Starting ad creation
+2025-12-29T18:35:42.012Z - Creating ad: ukgkjh in Electronics
+2025-12-29T18:35:42.013Z - Uploaded 1 files
+2025-12-29T18:35:42.025Z - Generating AI content...
+2025-12-29T18:36:19.599Z - Error in POST /api/ads: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.
+2025-12-29T18:40:42.826Z - Authenticate middleware hit
+2025-12-29T18:41:05.619Z - POST /api/ads hit - Starting ad creation
+2025-12-29T18:41:05.621Z - Creating ad: dfghj in Electronics
+2025-12-29T18:41:05.622Z - Uploaded 1 files
+2025-12-29T18:41:05.628Z - Generating AI content...
+2025-12-29T18:41:14.091Z - Error in POST /api/ads: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.
+2025-12-29T18:41:26.140Z - GET /api/ads hit
+2025-12-29T18:41:27.243Z - Found 0 ads
+2025-12-29T18:41:27.258Z - GET /api/ads hit
+2025-12-29T18:41:28.358Z - Found 0 ads
+2025-12-29T18:41:33.909Z - GET /api/ads hit
+2025-12-29T18:41:34.223Z - Found 0 ads
+2025-12-29T18:41:34.242Z - GET /api/ads hit
+2025-12-29T18:41:34.614Z - Found 0 ads
+2025-12-29T18:44:31.427Z - GET /api/ads hit
+2025-12-29T18:44:32.600Z - Found 0 ads
+2025-12-29T18:44:32.628Z - GET /api/ads hit
+2025-12-29T18:44:32.783Z - Found 0 ads
+2025-12-29T18:48:13.656Z - Authenticate middleware hit
+2025-12-29T18:48:16.484Z - POST /api/ads hit - Starting ad creation
+2025-12-29T18:48:16.484Z - Creating ad: ertgyh in Electronics
+2025-12-29T18:48:16.485Z - Uploaded 1 files
+2025-12-29T18:48:16.486Z - Generating AI content...
+2025-12-29T18:48:19.413Z - AI content generated successfully
+2025-12-29T18:48:19.615Z - Ad saved to DB: 6952ccf3a78bc1d499acddec
+2025-12-29T18:48:19.622Z - Ad shared to social platforms
+2025-12-29T18:48:19.737Z - GET /api/ads hit
+2025-12-29T18:48:20.083Z - Found 1 ads
+2025-12-29T18:48:20.112Z - GET /api/ads hit
+2025-12-29T18:48:20.456Z - Found 1 ads
+2025-12-29T18:56:48.534Z - Authenticate middleware hit
+2025-12-29T18:56:50.417Z - Authenticate middleware hit
+2025-12-29T18:56:50.497Z - Authenticate middleware hit
+2025-12-29T19:02:12.316Z - GET /api/ads hit
+2025-12-29T19:02:12.667Z - Found 1 ads
+2025-12-29T19:02:12.680Z - GET /api/ads hit
+2025-12-29T19:02:13.111Z - Found 1 ads
+2025-12-30T02:28:01.710Z - GET /api/ads hit
+2025-12-30T02:28:02.135Z - Found 1 ads
+2025-12-30T02:28:02.149Z - GET /api/ads hit
+2025-12-30T02:28:02.770Z - Found 1 ads
